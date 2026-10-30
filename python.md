@@ -1,0 +1,1 @@
+### Hi, I'm a Python programmer who wants to become an AI developer in the future. Right now, I'm proficient in the Tkinter, sys, random, and creating libraries. Of course, I also know MySQL Connector and MySQL itself to some extent
